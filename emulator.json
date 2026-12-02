@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "n64emu",
+  "system": "n64",
+  "system_name": "Nintendo 64",
+  "about": "A Nintendo 64 emulator in Rust, mostly written from scratch. It needs no BIOS or boot ROM.",
+  "source": "emuforge/n64emu",
+  "docs": "/n64emu/",
+  "media": "/n64emu-compatibility/"
+}

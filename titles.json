@@ -96,7 +96,7 @@
 {"id":"diddy-kong-racing","name":"Diddy Kong Racing"},
 {"id":"donald-duck-goin-quackers","name":"Donald Duck - Goin' Quackers"},
 {"id":"donald-duck-quack-attack","name":"Donald Duck - Quack Attack"},
-{"id":"donkey-kong-64","name":"Donkey Kong 64"},
+{"id":"donkey-kong-64","name":"Donkey Kong 64","known":[{"problem":"stops","release":"usa-cf806ff2"}]},
 {"id":"doom-64","name":"Doom 64"},
 {"id":"doraemon-2-nobita-to-hikari-no-shinden","name":"Doraemon 2 - Nobita to Hikari no Shinden"},
 {"id":"doraemon-3-nobita-no-machi-sos","name":"Doraemon 3 - Nobita no Machi SOS!"},
